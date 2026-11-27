@@ -52,12 +52,10 @@ SUPPORTED_EXTENSIONS = {
 }
 
 free_models = {
-        "Chatgpt-5": "openai/gpt-5-chat",
-        "Grok-4-Fast": "x-ai/grok-4-fast",
-        "Claude-Sonnet-4.5": "anthropic/claude-sonnet-4.5",
-        "Deepseek-v3": "deepseek/deepseek-chat-v3.1",
-        "Gemini-2.5-Flash-lite": "google/gemini-2.5-flash-lite",
-        "Qwen3.5-flash": "qwen/qwen3.5-flash-02-23",
-        "MiniMax-m1": "minimax/minimax-m1",
-        "Ministral-3": "mistralai/ministral-3b-2512"
+        "Nemotron-3": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "Baidu-5.5": "baidu/ernie-5.5-flash-preview:free",
+        "Particle-ai": "particle-ai/particle-1:free",
+        "Perplexity": "perplexity/pplx-decider-v1.3:free",
+        "lfm-3-1": "liquid/lfm-3-1.7b:free",
+        "Gemma-4": "google/gemma-4-26b-a4b-it:free"
     }
